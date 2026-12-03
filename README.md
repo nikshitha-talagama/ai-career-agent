@@ -1,4 +1,4 @@
-\# AI Career Agent
+\ AI Career Agent
 
 
 
@@ -6,27 +6,27 @@ An AI-powered career recommendation system that helps job seekers discover relev
 
 
 
-\## Features
+\ Features
 
 
 
-\- \*\*Conversational AI Agent:\*\* Interact with an AI career assistant.
+\- Conversational AI Agent: Interact with an AI career assistant.
 
-\- \*\*Semantic Job Search:\*\* Retrieve relevant jobs using sentence-transformer embeddings.
+\- Semantic Job Search: Retrieve relevant jobs using sentence-transformer embeddings.
 
-\- \*\*Skill Extraction:\*\* Identify technical skills from job descriptions.
+\- kill Extraction: Identify technical skills from job descriptions.
 
-\- \*\*Job Matching:\*\* Match candidate skills against required and preferred job skills.
+\- Job Matching: Match candidate skills against required and preferred job skills.
 
-\- \*\*Match Scores:\*\* Display job compatibility scores and missing skills.
+\- Match Scores: Display job compatibility scores and missing skills.
 
-\- \*\*Live Job Integration:\*\* Retrieve job listings from the Remotive API.
+\- Live Job Integration: Retrieve job listings from the Remotive API.
 
-\- \*\*LinkedIn Search:\*\* Generate targeted LinkedIn job-search links.
+\- LinkedIn Search: Generate targeted LinkedIn job-search links.
 
 
 
-\## Tech Stack
+\ Tech Stack
 
 
 
@@ -46,7 +46,7 @@ An AI-powered career recommendation system that helps job seekers discover relev
 
 
 
-\## Project Structure
+\ Project Structure
 
 
 
@@ -86,7 +86,7 @@ ai-career-agent/
 
 
 
-\## Setup and Run
+\ Setup and Run
 
 
 
@@ -190,9 +190,9 @@ The project includes an evaluation script (`eval.py`) for testing semantic job r
 
 
 
-\## Author
+\ Author
 
 
 
-\*\*nikshitha-talagama\*\*
+\Nikshitha-talagama
 
